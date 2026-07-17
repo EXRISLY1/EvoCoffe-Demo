@@ -41,9 +41,9 @@ ul { list-style: none; }
 .bg-dark { background-color: var(--color-espresso); color: var(--color-cream); }
 
 /* Typography Classes */
-.giant-text { font-size: clamp(4rem, 8vw, 8rem); line-height: 1.1; letter-spacing: -2px; }
+.giant-text { font-size: clamp(2.5rem, 6vw, 6.5rem); line-height: 1.1; letter-spacing: -2px; word-wrap: break-word; overflow-wrap: break-word; }
 .section-label { display: block; font-family: var(--font-body); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 5px; color: var(--color-caramel); margin-bottom: 20px; font-weight: 600; }
-.section-title { font-size: clamp(2.5rem, 4vw, 4.5rem); margin-bottom: 30px; color: var(--color-espresso); }
+.section-title { font-size: clamp(2rem, 4vw, 4.5rem); margin-bottom: 30px; color: var(--color-espresso); word-wrap: break-word; }
 .center { text-align: center; }
 
 /* Buttons */
@@ -79,8 +79,8 @@ ul { list-style: none; }
 .parallax-container { overflow: hidden; }
 
 /* Elegant Loading Screen */
-.preloader { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: var(--color-espresso); z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--color-cream); }
-.preloader-brand { font-family: var(--font-heading); font-size: 3rem; letter-spacing: 10px; margin-bottom: 40px; overflow: hidden; }
+.preloader { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: var(--color-espresso); z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--color-cream); padding: 0 20px; text-align: center; }
+.preloader-brand { font-family: var(--font-heading); font-size: clamp(1.5rem, 3vw, 3rem); letter-spacing: 10px; margin-bottom: 40px; overflow: hidden; max-width: 100%; word-wrap: break-word; }
 .preloader-line { width: 250px; height: 1px; background: rgba(255,255,255,0.1); position: relative; overflow: hidden; }
 .preloader-progress { position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: var(--color-caramel); animation: loadingLine 2s cubic-bezier(0.19, 1, 0.22, 1) infinite; }
 @keyframes loadingLine { 0% { left: -100%; } 100% { left: 100%; } }
@@ -89,9 +89,9 @@ ul { list-style: none; }
 .navbar { position: fixed; top: 0; width: 100%; padding: 35px 0; z-index: 1000; transition: var(--transition-smooth); color: var(--color-cream); mix-blend-mode: difference; }
 .navbar.scrolled { background: rgba(248, 246, 242, 0.95); backdrop-filter: blur(10px); padding: 20px 0; color: var(--color-espresso); mix-blend-mode: normal; border-bottom: 1px solid rgba(0,0,0,0.05); }
 .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1600px; margin: 0 auto; padding: 0 40px; }
-.logo { display: block; }
-.logo-text { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 600; line-height: 0.9; letter-spacing: 2px; }
-.logo-sub { font-size: 0.9rem; font-family: var(--font-body); letter-spacing: 8px; font-weight: 300; display: block; margin-left: 2px; }
+.logo { display: block; max-width: 100%; word-wrap: break-word; }
+.logo-text { font-family: var(--font-heading); font-size: clamp(1.2rem, 2vw, 2.2rem); font-weight: 600; line-height: 0.9; letter-spacing: 2px; }
+.logo-sub { font-size: clamp(0.7rem, 1vw, 0.9rem); font-family: var(--font-body); letter-spacing: 8px; font-weight: 300; display: block; margin-left: 2px; }
 .nav-links { display: flex; gap: 40px; }
 .nav-link { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; position: relative; }
 .nav-link::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1px; background: currentColor; transition: width 0.3s ease; }
